@@ -5,8 +5,7 @@ Deer are passive mobs that generally spawn in temperate, forested biomes, as wel
 When killed, Deer have a chance of dropping [Venison](https://github.com/Glitchfiend/FamiliarFauna/wiki/Venison), a meat that can be eaten raw, or cooked to restore additional hunger.
 
 Additionally, Deer also replace Cows in the biomes they spawn in.
-
-_**NOTE:** This feature can be disabled in the configuration settings!_
+(_**NOTE:** This feature can be disabled in the configuration settings!_)
 
 ## Spawn Biomes
 
