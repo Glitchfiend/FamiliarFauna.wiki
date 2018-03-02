@@ -17,8 +17,6 @@
 
 ![](https://i.imgur.com/E6vb80e.png)
 
----
-
 # Food
 [Return to top](#top)
 
