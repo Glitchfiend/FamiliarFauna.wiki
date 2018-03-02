@@ -11,8 +11,8 @@ Butterflies are ambient mobs that spawn in a variety of biomes.
 
 ---------------
 
-- _Cherry Blossom Grove (Biomes O' Plenty)_
-- _Eucalyptus Forest (Biomes O' Plenty)_
-- _Flower Field (Biomes O' Plenty)_
-- _Flower Island (Biomes O' Plenty)_
-- _Grassland (Biomes O' Plenty)_
+- Cherry Blossom Grove _(Biomes O' Plenty)_
+- Eucalyptus Forest _(Biomes O' Plenty)_
+- Flower Field _(Biomes O' Plenty)_
+- Flower Island _(Biomes O' Plenty)_
+- Grassland _(Biomes O' Plenty)_
