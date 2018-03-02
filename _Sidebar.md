@@ -12,4 +12,7 @@
 
 ![](https://i.imgur.com/a6HIs1M.png) [Bug Net](https://github.com/Glitchfiend/ToughAsNails/wiki/Bug-Net)  
 ![](https://i.imgur.com/sA0fCVQ.png) [Bug Habitat](https://github.com/Glitchfiend/ToughAsNails/wiki/Bug-Habitat)  
+
+**Food**
+
 ![](https://i.imgur.com/swCCM2y.png) [Venison](https://github.com/Glitchfiend/ToughAsNails/wiki/Venison)  
