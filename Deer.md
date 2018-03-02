@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/H0Fyg4H.png)
 
-Deer are passive mobs that generally spawn in forested biomes.  They randomly spawn as either a doe (Female) or buck (Male), and can sometimes appear naturally in their baby form.
+Deer are passive mobs that generally spawn in temperate, forested biomes, as well as some colder biomes.  They randomly spawn as either a doe (Female) or buck (Male), and can sometimes appear naturally in their baby form.
 
 When killed, mature Deer drop [Venison](https://github.com/Glitchfiend/FamiliarFauna/wiki/Venison), a meat that can be eaten raw, or cooked to restore additional hunger.
 
