@@ -6,7 +6,7 @@ When killed, deer have a chance of dropping [Venison](https://github.com/Glitchf
 
 ---------
 
-Additionally, deer also replace cows in the biomes they spawn in.
+Additionally, cow spawns are removed from biomes that deer spawn in, so it doesn't feel redundant, and deer have a greater chance of spawning.
 
 (_**NOTE:** This feature can be disabled in the configuration settings!_)
 
