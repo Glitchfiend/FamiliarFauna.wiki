@@ -1,18 +1,18 @@
 **[Home](https://github.com/Glitchfiend/FamiliarFauna/wiki)**
 
-**[Crafting Recipes](https://github.com/Glitchfiend/ToughAsNails/wiki/Crafting-Recipes)**
+**[Crafting Recipes](https://github.com/Glitchfiend/FamiliarFauna/wiki/Crafting-Recipes)**
 
 **Mobs**
 
-![](https://i.imgur.com/aZ8nwWJ.png) [Butterfly](https://github.com/Glitchfiend/ToughAsNails/wiki/Butterfly)  
-![](https://i.imgur.com/nXrKyDD.png) [Deer](https://github.com/Glitchfiend/ToughAsNails/wiki/Deer)  
-![](https://i.imgur.com/psTbuLp.png) [Snail](https://github.com/Glitchfiend/ToughAsNails/wiki/Snail)  
+![](https://i.imgur.com/aZ8nwWJ.png) [Butterfly](https://github.com/Glitchfiend/FamiliarFauna/wiki/Butterfly)  
+![](https://i.imgur.com/nXrKyDD.png) [Deer](https://github.com/Glitchfiend/FamiliarFauna/wiki/Deer)  
+![](https://i.imgur.com/psTbuLp.png) [Snail](https://github.com/Glitchfiend/FamiliarFauna/wiki/Snail)  
 
 **Items**
 
-![](https://i.imgur.com/a6HIs1M.png) [Bug Net](https://github.com/Glitchfiend/ToughAsNails/wiki/Bug-Net)  
-![](https://i.imgur.com/sA0fCVQ.png) [Bug Habitat](https://github.com/Glitchfiend/ToughAsNails/wiki/Bug-Habitat)  
+![](https://i.imgur.com/a6HIs1M.png) [Bug Net](https://github.com/Glitchfiend/FamiliarFauna/wiki/Bug-Net)  
+![](https://i.imgur.com/sA0fCVQ.png) [Bug Habitat](https://github.com/Glitchfiend/FamiliarFauna/wiki/Bug-Habitat)  
 
 **Food**
 
-![](https://i.imgur.com/swCCM2y.png) [Venison](https://github.com/Glitchfiend/ToughAsNails/wiki/Venison)  
+![](https://i.imgur.com/swCCM2y.png) [Venison](https://github.com/Glitchfiend/FamiliarFauna/wiki/Venison)  
