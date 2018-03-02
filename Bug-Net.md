@@ -6,4 +6,4 @@ Bug nets also lose durability with each catch.
 
 ## Crafting Recipe
 
-![](http://i.imgur.com/Oxy7xCS.png)
+![](https://i.imgur.com/0U3MIjE.png)
