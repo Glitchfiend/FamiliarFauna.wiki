@@ -8,13 +8,13 @@
 ![](https://i.imgur.com/nXrKyDD.png) [Deer](https://github.com/Glitchfiend/FamiliarFauna/wiki/Deer)  
 ![](https://i.imgur.com/psTbuLp.png) [Snail](https://github.com/Glitchfiend/FamiliarFauna/wiki/Snail)  
 
-**Items**
-
-![](https://i.imgur.com/a6HIs1M.png) [Bug Net](https://github.com/Glitchfiend/FamiliarFauna/wiki/Bug-Net)  
-![](https://i.imgur.com/sA0fCVQ.png) [Bug Habitat](https://github.com/Glitchfiend/FamiliarFauna/wiki/Bug-Habitat)  
-
 **Drops**
 
 ![](https://i.imgur.com/moyZBEl.png) [Snail Shell](https://github.com/Glitchfiend/FamiliarFauna/wiki/Snail-Shell)  
 ![](https://i.imgur.com/lZnGQZp.png) [Turkey](https://github.com/Glitchfiend/FamiliarFauna/wiki/Turkey-(Meat))  
 ![](https://i.imgur.com/swCCM2y.png) [Venison](https://github.com/Glitchfiend/FamiliarFauna/wiki/Venison)  
+
+**Items**
+
+![](https://i.imgur.com/a6HIs1M.png) [Bug Net](https://github.com/Glitchfiend/FamiliarFauna/wiki/Bug-Net)  
+![](https://i.imgur.com/sA0fCVQ.png) [Bug Habitat](https://github.com/Glitchfiend/FamiliarFauna/wiki/Bug-Habitat)  
