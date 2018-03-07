@@ -14,5 +14,6 @@
 ![](https://i.imgur.com/sA0fCVQ.png) [Bug Habitat](https://github.com/Glitchfiend/FamiliarFauna/wiki/Bug-Habitat)  
 
 **Drops**
+
 ![](https://i.imgur.com/moyZBEl.png) [Snail Shell](https://github.com/Glitchfiend/FamiliarFauna/wiki/Snail-Shell)  
 ![](https://i.imgur.com/swCCM2y.png) [Venison](https://github.com/Glitchfiend/FamiliarFauna/wiki/Venison)  
