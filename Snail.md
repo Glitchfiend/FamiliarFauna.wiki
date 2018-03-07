@@ -1,4 +1,4 @@
-![](https://i.imgur.com/touaiGw.png)
+![](https://i.imgur.com/LLiVHiu.png)
 
 Snails are ambient mobs that spawn in swampy biomes and randomly crawl around.  They don't serve much of a purpose other than atmosphere.
 
