@@ -6,7 +6,7 @@
 
 ![](https://i.imgur.com/aZ8nwWJ.png) [Butterfly](https://github.com/Glitchfiend/FamiliarFauna/wiki/Butterfly)  
 ![](https://i.imgur.com/nXrKyDD.png) [Deer](https://github.com/Glitchfiend/FamiliarFauna/wiki/Deer)  
-![](https://i.imgur.com/psTbuLp.png) [Snail](https://github.com/Glitchfiend/FamiliarFauna/wiki/Snail)  
+![](https://i.imgur.com/uKgL461.png) [Snail](https://github.com/Glitchfiend/FamiliarFauna/wiki/Snail)  
 
 **Drops**
 
