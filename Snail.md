@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/LLiVHiu.png)
 
-Snails are ambient mobs that spawn in swampy biomes and randomly crawl around.  They don't serve much of a purpose other than atmosphere.
+Snails are ambient mobs that spawn in swampy biomes and randomly crawl around.  When killed, they have a chance of dropping a [Snail Shell](https://github.com/Glitchfiend/FamiliarFauna/wiki/Snail-Shell).
 
 ## Spawn Biomes
 
