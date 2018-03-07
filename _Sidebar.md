@@ -16,5 +16,5 @@
 **Drops**
 
 ![](https://i.imgur.com/moyZBEl.png) [Snail Shell](https://github.com/Glitchfiend/FamiliarFauna/wiki/Snail-Shell)  
-![](https://i.imgur.com/lZnGQZp.png) [Turkey](https://github.com/Glitchfiend/FamiliarFauna/wiki/Turkey-Meat)  
+![](https://i.imgur.com/lZnGQZp.png) [Turkey](https://github.com/Glitchfiend/FamiliarFauna/wiki/Turkey-(Meat))  
 ![](https://i.imgur.com/swCCM2y.png) [Venison](https://github.com/Glitchfiend/FamiliarFauna/wiki/Venison)  
