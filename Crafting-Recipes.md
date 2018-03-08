@@ -15,7 +15,7 @@
 
 ### Bug Habitat
 
-![](https://i.imgur.com/E6vb80e.png)
+![](https://i.imgur.com/wsEuk8X.png)
 
 # Food
 [Return to top](#top)
