@@ -18,4 +18,4 @@
 **Items**
 
 ![](https://i.imgur.com/a6HIs1M.png) [Bug Net](https://github.com/Glitchfiend/FamiliarFauna/wiki/Bug-Net)  
-![](https://i.imgur.com/sA0fCVQ.png) [Bug Habitat](https://github.com/Glitchfiend/FamiliarFauna/wiki/Bug-Habitat)  
+![](https://i.imgur.com/SXpywcA.png) [Bug Habitat](https://github.com/Glitchfiend/FamiliarFauna/wiki/Bug-Habitat)  
