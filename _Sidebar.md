@@ -7,10 +7,12 @@
 ![](https://i.imgur.com/aZ8nwWJ.png) [Butterfly](https://github.com/Glitchfiend/FamiliarFauna/wiki/Butterfly)  
 ![](https://i.imgur.com/nXrKyDD.png) [Deer](https://github.com/Glitchfiend/FamiliarFauna/wiki/Deer)  
 ![](https://i.imgur.com/y5RAtEj.png) [Dragonfly](https://github.com/Glitchfiend/FamiliarFauna/wiki/Dragonfly)  
+![](https://i.imgur.com/uKgL461.png) [Pixie](https://github.com/Glitchfiend/FamiliarFauna/wiki/Pixie)  
 ![](https://i.imgur.com/uKgL461.png) [Snail](https://github.com/Glitchfiend/FamiliarFauna/wiki/Snail)  
 
 **Drops**
 
+![](https://i.imgur.com/moyZBEl.png) [Pixie Dust](https://github.com/Glitchfiend/FamiliarFauna/wiki/Pixie-Dust)  
 ![](https://i.imgur.com/moyZBEl.png) [Snail Shell](https://github.com/Glitchfiend/FamiliarFauna/wiki/Snail-Shell)  
 ![](https://i.imgur.com/lZnGQZp.png) [Turkey Leg](https://github.com/Glitchfiend/FamiliarFauna/wiki/Turkey-Leg)  
 ![](https://i.imgur.com/swCCM2y.png) [Venison](https://github.com/Glitchfiend/FamiliarFauna/wiki/Venison)  
