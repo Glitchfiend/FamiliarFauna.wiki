@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/dub7GwC.png)
 
-Pixie are ambient mobs that spawn in Magical biomes.  They appear in a variety of colors, and fly around in the air, making trails of bright, colorful pixie dust.
+Pixie are ambient mobs that spawn in magical biomes.  They appear in a variety of colors, and fly around in the air, making trails of bright, colorful pixie dust.
 
 When killed, they have a chance of dropping [Pixie Dust](https://github.com/Glitchfiend/FamiliarFauna/wiki/Pixie-Dust).
 
