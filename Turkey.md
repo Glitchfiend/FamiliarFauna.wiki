@@ -1,3 +1,40 @@
-Turkey are an upcoming mob!
+![](https://i.imgur.com/TiiGt2n.png)
+
+Turkey are passive mobs that generally spawn in temperate forest biomes, as well as some colder biomes.  
 
 When killed, mature turkey drop [Turkey Legs](https://github.com/Glitchfiend/FamiliarFauna/wiki/Turkey-Leg), which can be eaten raw, but they will give the Hunger effect, or they can cooked to be eaten safely and restore additional hunger.
+
+---------
+
+Additionally, cow spawns are removed from biomes that deer spawn in, so it doesn't feel redundant, and deer have a greater chance of spawning.
+
+(_**NOTE:** This feature can be disabled in the configuration settings!_)
+
+## Spawn Biomes
+
+**Vanilla:**
+
+- Birch Forest
+- Cold Taiga
+- Extreme Hills
+- Forest
+- Mega Taiga
+- Roofed Forest
+- Taiga
+
+**Biomes O' Plenty:**
+
+- Boreal Forest
+- Coniferous Forest
+- Dead Forest
+- Grove
+- Maple Woods
+- Mountain Foothills
+- Mystic Grove
+- Redwood Forest
+- Seasonal Forest
+- Shield
+- Snowy Coniferous Forest
+- Snowy Forest
+- Temperate Rainforest
+- Woodland
