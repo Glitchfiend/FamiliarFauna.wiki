@@ -9,6 +9,7 @@
 ![](https://i.imgur.com/y5RAtEj.png) [Dragonfly](https://github.com/Glitchfiend/FamiliarFauna/wiki/Dragonfly)  
 ![](https://i.imgur.com/IyhgEUP.png) [Pixie](https://github.com/Glitchfiend/FamiliarFauna/wiki/Pixie)  
 ![](https://i.imgur.com/uKgL461.png) [Snail](https://github.com/Glitchfiend/FamiliarFauna/wiki/Snail)  
+![](https://i.imgur.com/HLw7LSq.png) [Turkey](https://github.com/Glitchfiend/FamiliarFauna/wiki/Turkey)  
 
 **Drops**
 
