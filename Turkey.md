@@ -6,7 +6,7 @@ When killed, mature turkey drop [Turkey Legs](https://github.com/Glitchfiend/Fam
 
 ---------
 
-Additionally, cow spawns are removed from biomes that deer spawn in, so it doesn't feel redundant, and deer have a greater chance of spawning.
+Additionally, chicken spawns are removed from biomes that turkey spawn in, so it doesn't feel redundant, and turkey have a greater chance of spawning.
 
 (_**NOTE:** This feature can be disabled in the configuration settings!_)
 
