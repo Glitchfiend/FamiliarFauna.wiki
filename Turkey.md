@@ -1,4 +1,4 @@
-![](https://i.imgur.com/TiiGt2n.png)
+![](https://i.imgur.com/nMFEw0s.png)
 
 Turkey are passive mobs that generally spawn in temperate forest biomes, as well as some colder biomes.  
 
