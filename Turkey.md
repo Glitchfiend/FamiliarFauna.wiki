@@ -30,7 +30,6 @@ Additionally, chicken spawns are removed from biomes that turkey spawn in, so it
 - Grove
 - Maple Woods
 - Mountain Foothills
-- Mystic Grove
 - Redwood Forest
 - Seasonal Forest
 - Shield
@@ -38,3 +37,10 @@ Additionally, chicken spawns are removed from biomes that turkey spawn in, so it
 - Snowy Forest
 - Temperate Rainforest
 - Woodland
+
+**Traverse:**
+
+- Autumnal Woods
+- Coniferous Forest
+- Snowy Coniferous Forest
+- Woodlands
