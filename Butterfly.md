@@ -29,3 +29,10 @@ Additionally, butterflies named using Name Tags will retain their name even when
 - Rainforest
 - Sacred Springs
 - Tropical Island
+
+**Traverse:**
+
+- Lush Hills
+- Meadow
+- Mini Jungle
+- Rocky Plains
