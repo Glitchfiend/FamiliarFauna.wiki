@@ -24,3 +24,7 @@ Additionally, dragonflies named using Name Tags will retain their name even when
 - Shield
 - Temperate Rainforest
 - Wetland
+
+**Traverse:**
+
+- Lush Swamp
