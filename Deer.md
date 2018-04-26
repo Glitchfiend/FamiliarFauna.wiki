@@ -29,6 +29,7 @@ Additionally, cow spawns are removed from biomes that deer spawn in, so it doesn
 - Boreal Forest
 - Coniferous Forest
 - Dead Forest
+- Grove
 - Maple Woods
 - Meadow
 - Mountain Foothills
@@ -40,3 +41,10 @@ Additionally, cow spawns are removed from biomes that deer spawn in, so it doesn
 - Snowy Forest
 - Temperate Rainforest
 - Woodland
+
+**Traverse:**
+
+- Autumnal Woods
+- Coniferous Forest
+- Snowy Coniferous Forest
+- Woodlands
