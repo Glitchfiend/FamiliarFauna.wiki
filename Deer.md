@@ -48,3 +48,13 @@ Additionally, cow spawns are removed from biomes that deer spawn in, so it doesn
 - Coniferous Forest
 - Snowy Coniferous Forest
 - Woodlands
+
+**Conquest:**
+
+- Boreal Forest
+- Birch Forest
+- Deciduous Forest
+- Japanese Forest
+- Old Growth Forest
+- Lorein Forest
+- Mountains
