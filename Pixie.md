@@ -17,3 +17,7 @@ Additionally, pixies named using Name Tags will retain their name even when caug
 **Biomes O' Plenty:**
 
 - Mystic Grove
+
+**Twilight Forest:**
+
+- Enchanted Forest
