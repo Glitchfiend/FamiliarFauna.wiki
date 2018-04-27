@@ -36,3 +36,11 @@ Additionally, dragonflies named using Name Tags will retain their name even when
 - Twilight Stream
 - Twilight Swamp
 - Fire Swamp
+
+**Conquest:**
+
+- Alder Swamp
+- Bog
+- Marsh
+- Moorland
+- Tundra Marsh
