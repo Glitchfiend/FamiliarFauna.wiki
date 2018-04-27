@@ -21,10 +21,18 @@ Additionally, dragonflies named using Name Tags will retain their name even when
 - Land of Lakes
 - Lush Swamp
 - Marsh
+- Moor
 - Shield
 - Temperate Rainforest
+- Tundra
 - Wetland
 
 **Traverse:**
 
 - Lush Swamp
+
+**Twilight Forest:**
+
+- Twilight Stream
+- Twilight Swamp
+- Fire Swamp
