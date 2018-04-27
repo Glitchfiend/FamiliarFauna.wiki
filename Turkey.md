@@ -44,3 +44,18 @@ Additionally, chicken spawns are removed from biomes that turkey spawn in, so it
 - Coniferous Forest
 - Snowy Coniferous Forest
 - Woodlands
+
+**Twilight Forest:**
+
+- Dense Twilight Forest
+- Snowy Forest
+- Twilight Highlands
+
+**Conquest:**
+
+- Boreal Forest
+- Birch Forest
+- Deciduous Forest
+- Old Growth Forest
+- Lorein Forest
+- Mountains
