@@ -36,3 +36,17 @@ Additionally, butterflies named using Name Tags will retain their name even when
 - Meadow
 - Mini Jungle
 - Rocky Plains
+
+**Twilight Forest:**
+
+- Twilight Forest
+- Twilight Clearing
+- Firefly Forest
+- Enchanted Forest
+
+**Conquest:**
+
+- Deciduous Forest
+- Japanese Forest
+- Forest Flower Plains
+- Mediterranean
