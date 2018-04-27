@@ -23,3 +23,13 @@ Snails are ambient mobs that spawn in swampy biomes and randomly crawl around.  
 **Traverse:**
 
 - Lush Swamp
+
+**Twilight Forest:**
+
+- Twilight Swamp
+
+**Conquest:**
+
+- Alder Swamp
+- Bog
+- Marsh
